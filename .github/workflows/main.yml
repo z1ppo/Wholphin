@@ -82,6 +82,7 @@ jobs:
       #     path: |
       #       app/build/outputs/**/mapping.txt
       #     compression-level: 6
+      #
       - name: Delete ${{ env.TAG_NAME }} tag and release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
